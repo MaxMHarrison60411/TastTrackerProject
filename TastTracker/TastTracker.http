@@ -1,0 +1,6 @@
+@TastTracker_HostAddress = http://localhost:5253
+
+GET {{TastTracker_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
